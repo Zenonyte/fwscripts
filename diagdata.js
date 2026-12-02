@@ -4,7 +4,7 @@
 // @version      2025-06-17
 // @description  gg
 // @author       pragupea
-// @match        https://ruby.foxway.tech/*
+// @include      /^https:\/\/r.*a.*tech\/?/
 // @updateURL    https://raw.githubusercontent.com/Zenonyte/fwscripts/refs/heads/main/diagdata.js
 // @downloadURL  https://raw.githubusercontent.com/Zenonyte/fwscripts/refs/heads/main/diagdata.js
 // @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
