@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Better diagdata
 // @namespace    http://tampermonkey.net/
-// @version      2025-06-17
+// @version      26.1203
 // @description  gg
 // @author       pragupea
 // @include      /^https:\/\/r.*a.*tech\/?/
